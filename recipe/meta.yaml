@@ -3,14 +3,14 @@
 
 package:
   name: r-convertr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/SantanderMetGroup/convertR/archive/refs/tags/v{{ version }}.tar.gz
   sha256: d8618b76e27275a6dfac1204626449c2d12e4fb6347ad634c9391124cf4eb896
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
